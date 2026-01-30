@@ -1,0 +1,22 @@
+{
+    "name": "tomme87/doctrine-orm-hydration-error-reproducer",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Tom Roar Furunes",
+            "email": "tom.furunes@visma.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.2",
+        "doctrine/orm": "^2",
+        "doctrine/dbal": "^3",
+        "symfony/cache": "^7",
+        "symfony/var-exporter": "^7"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
